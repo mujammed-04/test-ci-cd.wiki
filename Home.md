@@ -45,9 +45,9 @@
 
 ## Запуск
 
-yarn dev                                    # разработка
-yarn build                                  # сборка
-PHOTO_COUNT=3 node --env-file=.env scripts/generate-gallery.mjs
+`yarn dev                                    # разработка`
+`yarn build                                  # сборка`
+`PHOTO_COUNT=3 node --env-file=.env scripts/generate-gallery.mjs`
 
 
 ## Атрибуция
